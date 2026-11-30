@@ -1,0 +1,62 @@
+# Mirror BasementOS data from basement-os-web into data/
+#
+# The LL2Quest world reads its terminal text, stats, roadmap, history and weather
+# from https://cloudstrife7.github.io/LL2-RemoteContent/data/. *.github.io is on
+# VRChat's string-loading allowlist, so every player sees it without turning on
+# "Allow Untrusted URLs". The files are produced in CloudStrife7/basement-os-web
+# (public/data/) by its own workflows; this job copies the top-level files across.
+#
+# Files that exist only here (vrcantina-weather.json, images/) are never touched,
+# and nothing is deleted. Both repos are public: no secrets, the push uses the
+# default GITHUB_TOKEN. Never add a CNAME to this repo (see README).
+
+name: Sync BasementOS data
+
+on:
+  schedule:
+    - cron: '20 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: sync-basementos-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch basement-os-web public/data
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/CloudStrife7/basement-os-web.git web
+          git -C web sparse-checkout set public/data
+
+      - name: Copy top-level data files
+        run: |
+          count=0
+          for f in web/public/data/*; do
+            [ -f "$f" ] || continue
+            cp "$f" "data/$(basename "$f")"
+            count=$((count+1))
+          done
+          if [ "$count" -eq 0 ]; then echo "No files found in basement-os-web/public/data - refusing to continue"; exit 1; fi
+          echo "Copied $count files"
+          rm -rf web
+
+      - name: Commit and push
+        run: |
+          git config --local user.name  "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No change to commit."
+            exit 0
+          fi
+          git commit -m "sync basementos data: $(git diff --staged --name-only | wc -l) file(s)"
+          git pull --rebase
+          git push
