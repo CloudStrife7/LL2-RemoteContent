@@ -1,12 +1,12 @@
 {
   "sessions": {
-    "total": 1159,
+    "total": 1167,
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 960,
+    "total_unlocks": 964,
     "counts": {
-      "basement_first_visit_achievement": 309,
+      "basement_first_visit_achievement": 310,
       "basement_regular_visitor_achievement": 15,
       "basement_shag_squad_achievement": 8,
       "basement_basement_dweller_achievement": 6,
@@ -32,8 +32,8 @@
       "basement_snake_10_games_earned": 0,
       "basement_snake_nokia_earned": 0,
       "basement_heavy_rain_earned": 56,
-      "basement_night_owl_earned": 145,
-      "basement_early_bird_earned": 128,
+      "basement_night_owl_earned": 146,
+      "basement_early_bird_earned": 130,
       "basement_weekend_warrior_earned": 127,
       "basement_streak_master_earned": 0,
       "basement_party_animal_earned": 2
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-10T02:28:15.339Z"
+  "last_updated": "2026-12-11T14:43:21.889Z"
 }
