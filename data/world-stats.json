@@ -1,21 +1,21 @@
 {
   "sessions": {
-    "total": 1235,
+    "total": 1243,
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 985,
+    "total_unlocks": 989,
     "counts": {
-      "basement_first_visit_achievement": 315,
+      "basement_first_visit_achievement": 316,
       "basement_regular_visitor_achievement": 16,
-      "basement_shag_squad_achievement": 8,
+      "basement_shag_squad_achievement": 9,
       "basement_basement_dweller_achievement": 6,
       "basement_retro_regular_achievement": 7,
       "basement_hottub_hero_achievement": 8,
       "basement_century_club_achievement": 5,
       "basement_lower_legend_achievement": 0,
-      "basement_quick_visit_earned": 106,
-      "basement_hangout_earned": 23,
+      "basement_quick_visit_earned": 107,
+      "basement_hangout_earned": 24,
       "basement_party_time_earned": 12,
       "basement_2_legit_2_quit_earned": 6,
       "basement_marathon_earned": 0,
@@ -62,14 +62,14 @@
     }
   },
   "apps": {
-    "total_opens": 834,
+    "total_opens": 836,
     "app_opens": {
       "Dashboard": 0,
       "Weather": 0,
       "Settings": 0,
       "Games": 31,
-      "HighScores": 35,
-      "Music": 50,
+      "HighScores": 36,
+      "Music": 51,
       "Stats": 500,
       "CatStats": 0,
       "Changelog": 0,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-17T22:58:27.889Z"
+  "last_updated": "2026-12-18T03:08:28.517Z"
 }
