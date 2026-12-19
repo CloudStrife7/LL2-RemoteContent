@@ -1,7 +1,7 @@
 {
   "current": {
-    "time": "2026-12-19T10:00",
-    "temperature_2m": 30.9,
+    "time": "2026-12-19T16:45",
+    "temperature_2m": 34.4,
     "weather_code": 3
   },
   "daily": {
@@ -17,21 +17,21 @@
       3,
       3,
       51,
-      81
+      53
     ],
     "temperature_2m_max": [
-      41.0,
-      46.9,
-      40.6,
-      50.3,
-      52.6
+      38.8,
+      46.1,
+      39.7,
+      51.3,
+      52.9
     ],
     "temperature_2m_min": [
       15.5,
-      31.2,
-      29.5,
-      40.6,
-      24.6
+      30.0,
+      29.4,
+      38.0,
+      25.0
     ]
   },
   "current_units": {
@@ -46,7 +46,7 @@
     "temperature_2m_max": "°F",
     "temperature_2m_min": "°F"
   },
-  "_relay_updated_at": 1797696591,
-  "_relay_updated_at_utc": "2026-12-19T16:09:51Z",
+  "_relay_updated_at": 1797720380,
+  "_relay_updated_at_utc": "2026-12-19T22:46:20Z",
   "_relay_source": "Open-Meteo.com (CC BY 4.0)"
 }
