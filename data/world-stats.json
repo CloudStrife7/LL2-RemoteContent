@@ -1,15 +1,15 @@
 {
   "sessions": {
-    "total": 1337,
+    "total": 1367,
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 1016,
+    "total_unlocks": 1018,
     "counts": {
       "basement_first_visit_achievement": 326,
       "basement_regular_visitor_achievement": 17,
       "basement_shag_squad_achievement": 10,
-      "basement_basement_dweller_achievement": 6,
+      "basement_basement_dweller_achievement": 8,
       "basement_retro_regular_achievement": 7,
       "basement_hottub_hero_achievement": 8,
       "basement_century_club_achievement": 5,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-21T19:00:50.962Z"
+  "last_updated": "2026-12-22T00:46:34.922Z"
 }
