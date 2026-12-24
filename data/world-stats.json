@@ -1,12 +1,12 @@
 {
   "sessions": {
-    "total": 1367,
+    "total": 1368,
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 1018,
+    "total_unlocks": 1022,
     "counts": {
-      "basement_first_visit_achievement": 326,
+      "basement_first_visit_achievement": 327,
       "basement_regular_visitor_achievement": 17,
       "basement_shag_squad_achievement": 10,
       "basement_basement_dweller_achievement": 8,
@@ -14,7 +14,7 @@
       "basement_hottub_hero_achievement": 8,
       "basement_century_club_achievement": 5,
       "basement_lower_legend_achievement": 0,
-      "basement_quick_visit_earned": 108,
+      "basement_quick_visit_earned": 109,
       "basement_hangout_earned": 24,
       "basement_party_time_earned": 12,
       "basement_2_legit_2_quit_earned": 6,
@@ -32,58 +32,58 @@
       "basement_snake_10_games_earned": 0,
       "basement_snake_nokia_earned": 0,
       "basement_heavy_rain_earned": 60,
-      "basement_night_owl_earned": 152,
-      "basement_early_bird_earned": 134,
+      "basement_night_owl_earned": 153,
+      "basement_early_bird_earned": 135,
       "basement_weekend_warrior_earned": 139,
       "basement_streak_master_earned": 0,
       "basement_party_animal_earned": 2
     }
   },
   "tales": {
-    "total_reads": 7,
+    "total_reads": 23,
     "story_reads": {
-      "APIECE": 3,
-      "BRITANNIA": 0,
-      "BRUCEJUICE": 0,
-      "CHIPS": 1,
-      "COLDCUP": 0,
-      "DISTRACTION": 0,
-      "HEATNET": 0,
-      "IDIOT": 0,
-      "LOSTFEST": 0,
-      "MCGILLICUDDY": 0,
-      "OAKENFOLD": 0,
-      "PICTOCHAT": 1,
-      "PINGU": 0,
-      "ROBODAD": 0,
-      "SNACKSAUSAGE": 1,
-      "STARRYNIGHT": 1,
+      "APIECE": 4,
+      "BRITANNIA": 1,
+      "BRUCEJUICE": 1,
+      "CHIPS": 2,
+      "COLDCUP": 1,
+      "DISTRACTION": 1,
+      "HEATNET": 1,
+      "IDIOT": 1,
+      "LOSTFEST": 1,
+      "MCGILLICUDDY": 1,
+      "OAKENFOLD": 1,
+      "PICTOCHAT": 2,
+      "PINGU": 1,
+      "ROBODAD": 1,
+      "SNACKSAUSAGE": 2,
+      "STARRYNIGHT": 2,
       "MYST": 0
     }
   },
   "apps": {
-    "total_opens": 836,
+    "total_opens": 861,
     "app_opens": {
       "Dashboard": 0,
       "Weather": 0,
       "Settings": 0,
       "Games": 31,
-      "HighScores": 36,
-      "Music": 51,
-      "Stats": 500,
+      "HighScores": 38,
+      "Music": 57,
+      "Stats": 503,
       "CatStats": 0,
       "Changelog": 0,
-      "GitHub": 83,
-      "Support": 29,
+      "GitHub": 89,
+      "Support": 30,
       "Analytics": 0,
-      "Keypad": 60,
-      "Tales": 46
+      "Keypad": 64,
+      "Tales": 49
     }
   },
   "keypad": {
-    "total_attempts": 95,
+    "total_attempts": 110,
     "successes": 4,
-    "failed_attempts": 91,
+    "failed_attempts": 106,
     "codes_discovered": {
       "EGG1": 0,
       "EGG2": 0,
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-22T00:46:34.922Z"
+  "last_updated": "2026-12-24T06:19:24.133Z"
 }
