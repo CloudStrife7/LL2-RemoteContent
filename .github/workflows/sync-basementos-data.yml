@@ -14,7 +14,13 @@ name: Sync BasementOS data
 
 on:
   schedule:
-    - cron: '20 * * * *'
+    # Every 10 minutes on paper. GitHub skips most scheduled runs: '20 * * * *'
+    # gave 3-4 a day (December 2026). A run with nothing new commits nothing.
+    - cron: '5-59/10 * * * *'
+  # A second chance: whenever GitHub does run the other job here.
+  workflow_run:
+    workflows: ["VRCantina weather relay"]
+    types: [completed]
   workflow_dispatch:
 
 concurrency:
