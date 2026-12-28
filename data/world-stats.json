@@ -1,12 +1,12 @@
 {
   "sessions": {
-    "total": 1370,
+    "total": 1372,
     "ended": 10
   },
   "achievements": {
-    "total_unlocks": 1026,
+    "total_unlocks": 1030,
     "counts": {
-      "basement_first_visit_achievement": 328,
+      "basement_first_visit_achievement": 329,
       "basement_regular_visitor_achievement": 17,
       "basement_shag_squad_achievement": 11,
       "basement_basement_dweller_achievement": 8,
@@ -14,7 +14,7 @@
       "basement_hottub_hero_achievement": 8,
       "basement_century_club_achievement": 5,
       "basement_lower_legend_achievement": 0,
-      "basement_quick_visit_earned": 110,
+      "basement_quick_visit_earned": 111,
       "basement_hangout_earned": 24,
       "basement_party_time_earned": 12,
       "basement_2_legit_2_quit_earned": 6,
@@ -32,8 +32,8 @@
       "basement_snake_10_games_earned": 0,
       "basement_snake_nokia_earned": 0,
       "basement_heavy_rain_earned": 60,
-      "basement_night_owl_earned": 153,
-      "basement_early_bird_earned": 135,
+      "basement_night_owl_earned": 154,
+      "basement_early_bird_earned": 136,
       "basement_weekend_warrior_earned": 140,
       "basement_streak_master_earned": 0,
       "basement_party_animal_earned": 2
@@ -62,22 +62,22 @@
     }
   },
   "apps": {
-    "total_opens": 862,
+    "total_opens": 868,
     "app_opens": {
       "Dashboard": 0,
       "Weather": 0,
       "Settings": 0,
       "Games": 31,
       "HighScores": 38,
-      "Music": 57,
-      "Stats": 503,
+      "Music": 58,
+      "Stats": 504,
       "CatStats": 0,
       "Changelog": 0,
       "GitHub": 89,
       "Support": 30,
       "Analytics": 0,
-      "Keypad": 65,
-      "Tales": 49
+      "Keypad": 66,
+      "Tales": 52
     }
   },
   "keypad": {
@@ -91,5 +91,5 @@
       "EGG4": 0
     }
   },
-  "last_updated": "2026-12-27T03:13:40.807Z"
+  "last_updated": "2026-12-28T06:17:29.815Z"
 }
