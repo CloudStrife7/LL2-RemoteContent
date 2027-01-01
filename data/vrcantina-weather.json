@@ -1,37 +1,37 @@
 {
   "current": {
-    "time": "2026-12-30T18:45",
-    "temperature_2m": 28.7,
+    "time": "2026-12-31T20:15",
+    "temperature_2m": 31.5,
     "weather_code": 3
   },
   "daily": {
     "time": [
-      "2026-12-30",
       "2026-12-31",
       "2027-01-01",
       "2027-01-02",
-      "2027-01-03"
+      "2027-01-03",
+      "2027-01-04"
     ],
     "weather_code": [
       45,
-      45,
       3,
       3,
-      3
+      3,
+      55
     ],
     "temperature_2m_max": [
-      32.6,
-      41.8,
-      41.3,
-      39.4,
-      39.9
+      44.6,
+      35.6,
+      40.5,
+      42.2,
+      49.1
     ],
     "temperature_2m_min": [
-      26.1,
-      24.8,
-      30.0,
-      29.0,
-      31.7
+      26.9,
+      27.5,
+      31.0,
+      32.4,
+      39.3
     ]
   },
   "current_units": {
@@ -46,7 +46,7 @@
     "temperature_2m_max": "°F",
     "temperature_2m_min": "°F"
   },
-  "_relay_updated_at": 1798678265,
-  "_relay_updated_at_utc": "2026-12-31T00:51:05Z",
+  "_relay_updated_at": 1798769827,
+  "_relay_updated_at_utc": "2027-01-01T02:17:07Z",
   "_relay_source": "Open-Meteo.com (CC BY 4.0)"
 }
